@@ -14,13 +14,13 @@ public class Client {
 
         Scanner s = new Scanner(System.in);
 
-        System.out.print("Premier opérande : ");
+        System.out.print("premier operandee");
         double op1 = s.nextDouble();
 
-        System.out.print("Opérateur (+ - * /) : ");
+        System.out.print("Opérateur");
         String operator = s.next();
 
-        System.out.print("Deuxième opérande : ");
+        System.out.print("2eme operande");
         double op2 = s.nextDouble();
 
         // Créeationn de l'objet opération
@@ -34,7 +34,7 @@ public class Client {
         ObjectInputStream ois = new ObjectInputStream(socket.getInputStream());
         Object response = ois.readObject();
 
-        System.out.println("Résultat reçu : " + response);
+        System.out.println("Résultat " + response);
 
         // Fermeture
         ois.close();
