@@ -26,7 +26,7 @@ public class Server {
         // Calcul du résultat
         double res = 0;
         String message;
-
+    //J'utilise le messaage et valueof pour rendre le resulta sous form de String nond 
         switch (operator) {
             case "+": res = operand1 + operand2; message = String.valueOf(res); break;
             case "-": res = operand1 - operand2; message = String.valueOf(res); break;
@@ -35,7 +35,7 @@ public class Server {
                 if (operand2 != 0)
                     message = String.valueOf(operand1 / operand2);
                 else
-                    message = "Erreur : division par zéro";
+                    message = "division par zéro";
                 break;
             default:
                 message = "Opérateur invalide";
