@@ -28,9 +28,12 @@ public class Server {
         String message;
     //J'utilise le messaage et valueof pour rendre le resulta sous form de String nond 
         switch (operator) {
-            case "+": res = operand1 + operand2; message = String.valueOf(res); break;
-            case "-": res = operand1 - operand2; message = String.valueOf(res); break;
-            case "*": res = operand1 * operand2; message = String.valueOf(res); break;
+            case "+": res = operand1 + operand2;
+                        message = String.valueOf(res); break;
+            case "-": res = operand1 - operand2;
+                        message = String.valueOf(res); break;
+            case "*": res = operand1 * operand2;
+                        message = String.valueOf(res); break;
             case "/":
                 if (operand2 != 0)
                     message = String.valueOf(operand1 / operand2);
